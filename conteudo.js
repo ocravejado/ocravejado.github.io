@@ -18,7 +18,7 @@ window.SITE = {
   cidades: [
     { nome: "Goiânia", linhas: [
       { texto: "Novembro · fechado" },
-      { texto: "Dezembro · 5 de 10 vagas restantes", mensagem: "Oi, Felipe! Vim pelo seu site e quero uma vaga de dezembro em Goiânia." },
+      { texto: "Dezembro · 3 de 10 vagas restantes", mensagem: "Oi, Felipe! Vim pelo seu site e quero uma vaga de dezembro em Goiânia." },
       { texto: "Janeiro · fechado" }
     ] },
     { nome: "Floripa", linhas: [
